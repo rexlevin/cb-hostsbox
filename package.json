@@ -8,6 +8,13 @@
     "author": "rexlevin",
     "license": "Apache-2.0",
     "homepage": "https://github.com/rexlevin/cb-hostsbox",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/rexlevin/cb-hostsbox.git"
+    },
+    "bugs": {
+        "url": "https://github.com/rexlevin/cb-hostsbox/issues"
+    },
     "main": "main.js",
     "logo": "public/logo.png",
     "keywords": [
