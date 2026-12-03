@@ -50,6 +50,7 @@
         "files": [
             "main.js",
             "preload.js",
+            "lib/**/*",
             "build/**/*",
             "public/**/*",
             "package.json"
